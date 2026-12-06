@@ -1,5 +1,5 @@
 {
   "framework": "nextjs",
-  "installCommand": "npm ci",
+  "installCommand": "npm install -g npm@11.6.2 && npm ci",
   "buildCommand": "npm run build"
 }
