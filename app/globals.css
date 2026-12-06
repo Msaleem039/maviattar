@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --cream: #ffffff;
+  --ink: #111111;
+  --muted: #666666;
+  --sage: #111111;
+  --terra: #111111;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cream: #ffffff;
+  --color-cream-deep: #f8f8f8;
+  --color-ink: #111111;
+  --color-muted: #666666;
+  --color-sage: #111111;
+  --color-sage-soft: #f6f6f6;
+  --color-terra: #111111;
+  --color-terra-deep: #000000;
+  --color-card: #ffffff;
+  --color-forest: #2f2f2f;
+  --color-shell: #2f2f2f;
+  --font-sans: var(--font-nunito-gf), "Nunito", sans-serif;
+  --font-serif: var(--font-cormorant-gf), "Cormorant Garamond", serif;
+  --font-script: var(--font-great-vibes-gf), "Great Vibes", cursive;
+}
+
+html {
+  overflow-x: clip;
+}
+
+body {
+  background: #ffffff;
+  color: #111111;
+  font-family: var(--font-nunito-gf), "Nunito", sans-serif;
+  overflow-x: clip;
+}
+
+::selection {
+  background: #eeeeee;
+  color: #212121;
+}
+
+.field {
+  width: 100%;
+  border-radius: 0.95rem;
+  border: 1px solid #dedede;
+  background: #ffffff;
+  padding: 0.8rem 0.95rem;
+  color: #212121;
+  outline: none;
+}
+
+.field:focus {
+  border-color: #505050;
+  box-shadow: 0 0 0 3px rgba(80, 80, 80, 0.16);
+}
+
+.script-title {
+  font-family: var(--font-great-vibes-gf), "Great Vibes", cursive;
+  font-weight: 400;
+  line-height: 1.05;
+  color: #212121;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+button.bg-terra,
+a.bg-terra,
+span.bg-terra {
+  color: #ffffff;
+}
+
+.money-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.money-row > :first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.money-row > :last-child {
+  max-width: 58%;
+  flex-shrink: 0;
+  text-align: right;
+}

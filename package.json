@@ -1,0 +1,39 @@
+{
+  "name": "maviattar-clothing",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test --test-force-exit tests/rules.test.ts tests/store.test.ts tests/rules-backend.test.js tests/api.test.ts"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "canvas-confetti": "^1.9.4",
+    "cloudinary": "^2.9.0",
+    "ejs": "^4.0.1",
+    "framer-motion": "^13.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^1.39.0",
+    "mongoose": "^8.19.3",
+    "next": "16.3.4",
+    "nodemailer": "^8.0.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "stripe": "^15.12.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.3.4",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
