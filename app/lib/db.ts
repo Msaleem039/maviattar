@@ -197,7 +197,7 @@ export function seedDatabase(db: DatabaseSync) {
     );
     const now = new Date().toISOString();
     for (const dish of DISHES) {
-      insert.run(dish.id, dishSlug(dish), dish.name, dish.category, eurosToCents(dish.price), dish.image, dish.description, dish.category === "formules" ? 1 : 0, now);
+      insert.run(dish.id, dishSlug(dish), dish.name, dish.category, eurosToCents(dish.price), dish.image, dish.description, dish.isCombo ? 1 : 0, now);
     }
     const extra = db.prepare("INSERT INTO extras (id, name, price_cents, available) VALUES (?, ?, ?, 1)");
     const link = db.prepare("INSERT OR IGNORE INTO product_extras (product_id, extra_id) VALUES (?, ?)");
